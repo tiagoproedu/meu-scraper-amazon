@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scraper da Amazon</title>
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <h1>Buscador de Produtos na Amazon</h1>
+        <p>Digite uma palavra-chave para buscar produtos na primeira página.</p>
+      </header>
+
+      <main>
+        <div class="form-busca">
+          <input type="text" id="campo-busca" placeholder="Ex: fone de ouvido bluetooth" />
+          <button id="botao-buscar">Buscar</button>
+        </div>
+        
+        <div id="feedback-usuario"></div>
+
+        <div id="resultados">
+          </div>
+      </main>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
